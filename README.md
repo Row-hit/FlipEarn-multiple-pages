@@ -1,3 +1,8 @@
+live : https://row-hit.github.io/FlipEarn-multiple-pages
+
+
+
+
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
